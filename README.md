@@ -168,3 +168,5 @@ Voici une version plus conforme à la méthode MERISE pour l'analyse de la phase
 
 <img width="911" height="829" alt="Capture d’écran 2026-02-27 à 14 46 24" src="https://github.com/user-attachments/assets/3495c7fc-2203-4d6c-b205-3b5d950b7a6b" />
 
+
+# Modèle MLD :
