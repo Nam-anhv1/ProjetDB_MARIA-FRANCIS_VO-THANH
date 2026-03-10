@@ -199,3 +199,54 @@ Gère = (#ID_AGENT, #ID_MANDAT, Date_attribution DATE);
 Paye = (#ID_CONTRAT, #ID_PAIEMENT, Pénalités VARCHAR(50));
 
 Produit = (#ID_CONTRAT, #ID_DOCUMENT, Statut VARCHAR(50));
+
+
+# Scénario d’utilisation de la base
+
+Cette base de données modélise l’activité d’une agence immobilière qui gère des biens en vente et en location dans plusieurs villes françaises, notamment Paris et Lyon. L’agence travaille avec des propriétaires qui lui confient leurs biens via des mandats, des clients qui visitent ces biens et peuvent ensuite signer des contrats (de vente, de location ou de gestion), des agents qui organisent les visites, ainsi qu’un suivi des paiements et des documents associés (compromis, actes, baux, etc.).
+
+Le responsable d’agence (ou analyste commercial) doit préparer un rapport de suivi de l’activité pour le début de l’année 2025.
+À partir de la base de données, il veut répondre aux questions suivantes :
+
+1. « Quels sont les biens situés à Paris dont le prix de vente est compris entre 400 000 € et 900 000 €, et comment se répartissent‑ils par ordre décroissant de prix ? »
+
+2. « Quels sont les clients dont le budget maximum dépasse 800 000 €, classés du budget le plus élevé au plus faible ? »
+
+3. « Quels sont les différents types de biens (sans doublons) que l’agence gère actuellement ? »
+
+4. « Quelles visites ont été réalisées après le 1er février 2025, et à quelle date ont‑elles eu lieu ? »
+
+5. « Quels paiements ont été effectués pour des montants précis (1400, 2100 ou 3200 euros), et à quelles dates ? »
+
+6. « Quel est le prix de vente moyen pour chaque type de bien (appartement, maison, etc.) dans le portefeuille de l’agence ? »
+
+7. « Pour quels types de biens l’agence dispose‑t‑elle d’au moins trois biens, et combien de biens y a‑t‑il pour chacun de ces types ? »
+
+8. « Combien de visites a reçu chaque bien, et quels sont les biens les plus visités ? »
+
+9. « Pour chaque contrat, quel est le montant total qui a été payé à travers les différents paiements associés ? »
+
+10. « Quel est le niveau moyen des honoraires perçus par l’agence selon le type de mandat ? »
+
+11. « Pour chaque contrat signé, quel est le client concerné et quelle est l’adresse du bien associé ? »
+
+12. « Pour chaque visite, quel bien a été visité, par quel agent, et quelle durée de visite a été organisée ? »
+
+13. « Quels sont les biens gérés par l’agence et qui en est le propriétaire (nom et prénom) ? »
+
+14. « Pour chaque mandat, quel est le bien concerné, quelles sont les dates de début et de fin, et quel propriétaire a confié ce bien à l’agence ? »
+
+15. « Pour chaque agent, combien de visites a‑t‑il organisées, et quels sont les agents les plus actifs ? »
+
+16. « Quels biens ont fait l’objet d’au moins une visite par des clients ? »
+
+17. « Quels clients ont déjà signé au moins un contrat avec l’agence ? »
+
+18. « Quels biens ont au moins un mandat enregistré auprès de l’agence ? »
+
+19. « Quels clients ont un budget maximum supérieur à tous les prix de vente des biens situés à Lyon ? »
+
+20. « Quels clients ont signé au moins deux contrats avec l’agence (clients les plus fidèles) ? »
+
+
+
